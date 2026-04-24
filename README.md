@@ -46,6 +46,13 @@ npm start
 | GET | `/projects` | List all active project budgets |
 | GET | `/projects/:id`| View details on a specific project |
 
+All tenant-scoped routes require an `x-tenant-id` header that matches the tenant you want to read.
+
+Example:
+```bash
+curl -H "x-tenant-id: 1" http://localhost:3000/users
+```
+
 ---
 
 ## 🛠️ Internal Roadmap (Upcoming Features)
